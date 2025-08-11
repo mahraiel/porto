@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mahraiel Thabet — AI & Data Science Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:Poppins,sans-serif; background:#0d0d16; color:#fff; overflow-x:hidden;}
+
+    /* Intro Screen */
+    .intro-screen {height:100vh; display:flex; align-items:center; justify-content:center; flex-direction:column; background:#fff; color:#000; text-align:center;}
+    .intro-photo {width:220px; height:220px; border-radius:50%; overflow:hidden; border:4px solid #6d28d9; box-shadow:0 0 30px #a78bfa;}
+    .intro-photo img {width:100%; height:100%; object-fit:cover;}
+    .intro-title {margin-top:20px; font-size:28px; font-weight:700; color:#6d28d9;}
+    .scroll-down {margin-top:40px; font-size:18px; color:#6d28d9; animation:bounce 1.5s infinite;}
+
+    @keyframes bounce {0%, 100% {transform: translateY(0);} 50% {transform: translateY(-10px);}}
+
+    header {display:flex; justify-content:space-between; align-items:center; padding:20px 40px; background:rgba(0,0,0,0.5); backdrop-filter:blur(8px); position:sticky; top:0; z-index:10;}
+    nav ul {display:flex; gap:25px; list-style:none;}
+    nav a {color:#e9d5ff; text-decoration:none; font-weight:500; transition:color 0.3s;}
+    nav a:hover {color:#c084fc;}
+
+    section {padding:70px 40px; max-width:1100px; margin:auto; position:relative;}
+    section::before {content:''; position:absolute; inset:0; background:url('data-science-pattern.svg') center/contain no-repeat; opacity:0.05; z-index:-1;}
+    h2 {color:#c084fc; margin-bottom:25px; font-size:32px; display:flex; align-items:center; gap:10px;}
+
+    .card {background:rgba(255,255,255,0.05); padding:25px; border-radius:16px; margin-bottom:20px; box-shadow:0 4px 12px rgba(0,0,0,0.6);}
+    .emoji {font-size:28px;}
+    .cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.cert-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.cert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(192,132,252,0.5);
+}
+.cert-card h3 {
+  color: #c084fc;
+  margin-bottom: 5px;
+}
+.cert-card p {
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+    footer {text-align:center; padding:25px; color:#9ca3af; font-size:14px;}
+  </style>
+</head>
+<body>
+  <div class="intro-screen">
+    <div class="intro-photo"><img src="https://media.licdn.com/dms/image/v2/D4D03AQG38hdc1VU_Mg/profile-displayphoto-shrink_800_800/B4DZYN35mSHsAc-/0/1743989480459?e=1757548800&v=beta&t=sQzDvdtjtPdvt4nvF-UCrHjBISRuFgd2nABFEdBWfdU" alt="Mahraiel Thabet"></div>
+    <div class="intro-title">Hi, I’m Mahraiel Thabet</div>
+    <p>I’m Mahraiel Thabet — a passionate data scientist dedicated to turning complex datasets into clear, actionable, and impactful solutions. With hands-on experience in machine learning, big data, and analytics, I build and deploy intelligent models that detect patterns, predict trends, and solve real-world challenges. My unique mix of technical expertise and strategic vision empowers businesses and organizations to make smarter, data-driven decisions that drive innovation and leave a lasting impact.</p>
+    <div class="scroll-down">⬇ Scroll Down ⬇</div>
+  </div>
+
+<section id="skills">
+  <h2><span class="emoji">🧠</span>Skills</h2>
+  <div class="skill-bar">
+    <span>Python</span>
+    <div class="bar"><div class="progress" style="width: 95%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Scikit-learn</span>
+    <div class="bar"><div class="progress" style="width: 90%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>TensorFlow</span>
+    <div class="bar"><div class="progress" style="width: 85%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>PyTorch</span>
+    <div class="bar"><div class="progress" style="width: 80%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>XGBoost</span>
+    <div class="bar"><div class="progress" style="width: 85%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Pandas</span>
+    <div class="bar"><div class="progress" style="width: 95%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>NumPy</span>
+    <div class="bar"><div class="progress" style="width: 90%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Spark</span>
+    <div class="bar"><div class="progress" style="width: 75%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Kafka</span>
+    <div class="bar"><div class="progress" style="width: 70%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Tableau</span>
+    <div class="bar"><div class="progress" style="width: 85%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Power BI</span>
+    <div class="bar"><div class="progress" style="width: 85%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>Flask</span>
+    <div class="bar"><div class="progress" style="width: 80%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>React</span>
+    <div class="bar"><div class="progress" style="width: 75%"></div></div>
+  </div>
+</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #0d0d16;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+  }
+  .projects-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 20px;
+  }
+  .projects-section h2 {
+    text-align: center;
+    color: #c084fc;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+  .projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+  }
+  .project-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    transform: translateY(50px);
+    opacity: 0;
+    transition: transform 0.6s ease, opacity 0.6s ease, box-shadow 0.3s ease;
+  }
+  .project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(192,132,252,0.7);
+  }
+  .project-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  .tech-stack {
+    font-size: 0.9rem;
+    color: #a78bfa;
+    margin-bottom: 15px;
+  }
+  .project-desc {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #ddd;
+  }
+  /* Animation when visible */
+  .project-card.show {
+    transform: translateY(0);
+    opacity: 1;
+  }
+</style>
+</head>
+<body>
+
+<section class="projects-section">
+  <h2>🚀 Projects</h2>
+  <div class="projects-container">
+    <div class="project-card">
+      <div class="project-title">Intrusion Detection System (IDS)</div>
+      <div class="tech-stack">Random Forest, SVM, TensorFlow, Flask, React, Google Cloud</div>
+      <div class="project-desc">
+        Real-time network attack detection system with backend API and interactive React dashboard.
+        Implemented ML models to detect malicious traffic patterns with high accuracy and deployed on Google Cloud.
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-title">Bitcoin Price Prediction</div>
+      <div class="tech-stack">LSTM, TensorFlow, Scikit-learn</div>
+      <div class="project-desc">
+        Time-series forecasting using LSTM neural networks to predict Bitcoin price trends.
+        Trained on historical market data and deployed model on a secure Linux server.
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-title">Big Data Phishing Detection System</div>
+      <div class="tech-stack">Apache Kafka, Spark, MLlib, React</div>
+      <div class="project-desc">
+        Built a real-time phishing detection pipeline processing large-scale streaming data.
+        Integrated with a React dashboard for monitoring and deployed with Spark streaming.
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-title">NTI Machine Learning Final Project</div>
+      <div class="tech-stack">Scikit-learn, Pandas, NumPy</div>
+      <div class="project-desc">
+        Applied core ML algorithms to a real dataset. Included data preprocessing, feature engineering,
+        model training, evaluation, and optimization for high performance.
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Simple scroll animation
+  const cards = document.querySelectorAll('.project-card');
+  window.addEventListener('scroll', () => {
+    const triggerBottom = window.innerHeight * 0.85;
+    cards.forEach(card => {
+      const cardTop = card.getBoundingClientRect().top;
+      if (cardTop < triggerBottom) {
+        card.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
+
+<style>
+.skill-bar {margin-bottom:15px;}
+.skill-bar span {display:block; margin-bottom:5px; font-weight:500;}
+.bar {
+  width: 100%;
+  background: rgba(255,255,255,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  height: 12px;
+}
+.progress {
+  height: 100%;
+  background: #6d28d9; /* لون موحد */
+  transition: width 0.6s ease;
+}
+</style>
+
+<section id="experience" class="timeline-section">
+  <h2>💼 Experience</h2>
+  <div class="timeline">
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Instabug <span class="date">May 2023 – Jan 2024</span></h3>
+        <p class="role">Data Scientist Intern</p>
+        <ul>
+          <li>Analyzed large datasets using Python and SQL.</li>
+          <li>Built ML models (Scikit-learn, TensorFlow) to predict user behavior.</li>
+          <li>Improved model accuracy by 15%.</li>
+          <li>Created dashboards in Tableau and Power BI.</li>
+          <li>Collaborated with product teams to enhance app stability by 10%.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="content">
+        <h3>IBM Egypt <span class="date">Dec 2022 – Jun 2023</span></h3>
+        <p class="role">AI Intern</p>
+        <ul>
+          <li>Built ML and NLP models using Watson, Scikit-learn, and TensorFlow.</li>
+          <li>Cleaned and prepared large datasets.</li>
+          <li>Deployed models on IBM Cloud.</li>
+          <li>Supported research on new AI algorithms.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Veezta <span class="date">Jan 2024 – Sep 2024</span></h3>
+        <p class="role">Machine Learning Intern</p>
+        <ul>
+          <li>Built fraud detection models (Random Forest, XGBoost).</li>
+          <li>Implemented NLP pipelines for sentiment analysis.</li>
+          <li>Deployed models via Flask API.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="content">
+        <h3>CIB <span class="date">Jun 2025 – Jul 2025</span></h3>
+        <p class="role">Data Science Intern</p>
+        <ul>
+          <li>Developed and fine-tuned fraud detection models using Random Forest and XGBoost to identify suspicious banking transactions.</li>
+          <li>Designed and implemented NLP pipelines for customer sentiment analysis based on feedback and transaction data.</li>
+          <li>Deployed machine learning models using Flask APIs to integrate with internal banking systems.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>NTI <span class="date">1 Month Intensive Program</span></h3>
+        <p class="role">Machine Learning Trainee</p>
+        <ul>
+          <li>Completed an intensive ML program covering supervised and unsupervised learning.</li>
+          <li>Worked on real-world datasets applying feature engineering and model evaluation.</li>
+          <li>Built multiple projects including classification, regression, and clustering tasks.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.timeline-section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 20px;
+}
+.timeline-section h2 {
+  color: #c084fc;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.timeline {
+  position: relative;
+  padding: 20px 0;
+}
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  background-color: #a78bfa;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  padding: 20px 40px;
+  position: relative;
+  width: 50%;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+.timeline-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.timeline-item.left {
+  left: 0;
+}
+.timeline-item.right {
+  left: 50%;
+}
+
+.content {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+.timeline-item.left .content {
+  margin-right: auto;
+}
+.timeline-item.right .content {
+  margin-left: auto;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #a78bfa;
+  font-weight: normal;
+}
+.role {
+  color: #d1d5db;
+  margin-bottom: 10px;
+}
+.content ul {
+  padding-left: 20px;
+}
+.content li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #ddd;
+}
+</style>
+
+<script>
+const items = document.querySelectorAll('.timeline-item');
+window.addEventListener('scroll', () => {
+  const trigger = window.innerHeight * 0.85;
+  items.forEach(item => {
+    const top = item.getBoundingClientRect().top;
+    if (top < trigger) {
+      item.classList.add('show');
+    }
+  });
+});
+</script>
+
+<section id="certifications">
+  <h2><span class="emoji">🎓</span>Certifications</h2>
+  <div class="cert-grid">
+    <div class="cert-card">
+      <h3>IBM Data Science Professional Certificate</h3>
+      <p>Coursera</p>
+    </div>
+    <div class="cert-card">
+      <h3>Machine Learning</h3>
+      <p>Stanford University — Andrew Ng</p>
+    </div>
+    <div class="cert-card">
+      <h3>TensorFlow Developer Certificate</h3>
+      <p>DeepLearning.AI</p>
+    </div>
+    <div class="cert-card">
+      <h3>Machine Learning Intensive Training</h3>
+      <p>NTI — National Telecommunications Institute</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="languages">
+  <h2><span class="emoji">🌐</span>Languages</h2>
+  <div class="skill-bar">
+    <span>Arabic — Native</span>
+    <div class="bar"><div class="progress" style="width: 100%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>English — Professional Working Proficiency (C1)</span>
+    <div class="bar"><div class="progress" style="width: 90%"></div></div>
+  </div>
+  <div class="skill-bar">
+    <span>German — Professional Working Proficiency (C1)</span>
+    <div class="bar"><div class="progress" style="width: 90%"></div></div>
+  </div>
+</section>
+<section id="education" class="timeline-section">
+  <h2>🎓 Education</h2>
+      <div class="content">
+        <h3>Alexandria University <span class="date">Aug 2023 – Sep 2027</span></h3>
+        <p class="role">Bachelor of Science in Computer Science</p>
+        <ul>
+          <li>Focused on Artificial Intelligence, Data Science, and Software Engineering.</li>
+          <li>Completed projects in Machine Learning, Big Data, and Web Development.</li>
+          <li>Active member of AI & Data Science student clubs.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <section id="contact">
+    <h2><span class="emoji">📩</span>Contact</h2>
+    <div class="card">Email: <a href="mailto:emahraiel@gmail.com" style="color:#c084fc">emahraiel@gmail.com</a></div>
+    <div class="card">Phone: +20 1274755170</div>
+    <div class="card">LinkedIn: <a href="https://www.linkedin.com/in/mahraiel-thabet-bb3bbb239/" style="color:#c084fc">mahraiel-thabet</a></div>
+  </section>
+
+  <footer>© <span id="year"></span> Mahraiel Thabet · Built with ❤️</footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
